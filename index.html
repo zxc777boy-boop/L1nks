@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ссылки Кирсекса</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Montserrat', sans-serif;
+            /* Фон по твоей ссылке */
+            background: url('https://newphoto.club/uploads/posts/2024-10/1729427112_newphoto-club-6spu-p-anime-oboi-na-stenu-cherno-belie-33.jpg') no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        /* Затемняющий слой, чтобы контент не терялся на фоне */
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.4);
+            z-index: 0;
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            background: rgba(0, 0, 0, 0.7); /* Темная панель */
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.8);
+            text-align: center;
+            width: 350px;
+        }
+
+        h1 {
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 2em;
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .link-card {
+            display: flex;
+            align-items: center;
+            padding: 15px 20px;
+            border-radius: 12px;
+            text-decoration: none;
+            color: white;
+            font-weight: 600;
+            font-size: 1.1em;
+            background: #000000; /* Все кнопки черные */
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.4s ease;
+        }
+
+        .link-card i {
+            font-size: 1.5em;
+            margin-right: 15px;
+            width: 30px;
+            text-align: center;
+        }
+
+        /* Индивидуальная подсветка при наведении */
+        
+        /* Телеграм - Голубая */
+        .tg:hover {
+            border-color: #0088cc;
+            box-shadow: 0 0 20px rgba(0, 136, 204, 0.8);
+            transform: scale(1.03);
+        }
+
+        /* Дискорд - Своя (Blurple) */
+        .ds:hover {
+            border-color: #5865F2;
+            box-shadow: 0 0 20px rgba(88, 101, 242, 0.8);
+            transform: scale(1.03);
+        }
+
+        /* Тикток - Красненькая */
+        .tt:hover {
+            border-color: #ff0050;
+            box-shadow: 0 0 20px rgba(255, 0, 80, 0.8);
+            transform: scale(1.03);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="overlay"></div>
+
+    <div class="container">
+        <h1>Ссылки Кирсекса</h1>
+        
+        <div class="links">
+            <a href="https://t.me/kirseeex" target="_blank" class="link-card tg">
+                <i class="fab fa-telegram-plane"></i>
+                Telegram
+            </a>
+
+            <a href="https://discord.gg/w7n8EnkZmn" target="_blank" class="link-card ds">
+                <i class="fab fa-discord"></i>
+                Discord
+            </a>
+
+            <a href="https://www.tiktok.com/@k1rseex" target="_blank" class="link-card tt">
+                <i class="fab fa-tiktok"></i>
+                TikTok
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>Ы
